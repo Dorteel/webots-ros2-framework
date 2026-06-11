@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ROS 2 and colcon
+build/
+install/
+log/
+
+# Generated scene graphs
+scene_graphs/
+
+# Webots generated files
+*.wbproj
+*.wbt.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+*~
+*.swp
+.DS_Store

@@ -1,0 +1,872 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/cabinet/protos/Cabinet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/cabinet/protos/CabinetHandle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/PaintedWood.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Ceiling.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Door.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/solids/protos/SolidBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Window.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/fridge/protos/Fridge.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Worktop.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Sink.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/HotPlate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/oven/protos/Oven.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/CeilingLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/chairs/protos/Chair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Carafe.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/WaterBottle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/BeerBottle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/drinks/protos/Can.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/FruitBowl.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/Apple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/Orange.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Cookware.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Lid.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/WoodenSpoon.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Fork.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Spoon.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Knife.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Plate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Glass.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Wineglass.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/HoneyJar.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/JamJar.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/CerealBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/BiscuitBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/pal_robotics/tiago/protos/Tiago.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  fieldOfView 1.1
+  orientation 0.3020862482261439 0.20668445004309416 -0.9306048768102584 2.2235154749442656
+  position 2.265973162000391 2.262019853714804 4.463505585358415
+  exposure 0.7999999999999999
+}
+TexturedBackground {
+  texture "empty_office"
+  skybox FALSE
+  skyColor [
+    0.2 0.2 0.2
+  ]
+}
+Cabinet {
+  translation 2.15 -1 0.83
+  rotation 0 0 1 3.14159
+  name "cabinet(1)"
+  depth 0.7
+  outerThickness 0.02
+  rowsHeights [
+    0.2, 0.2, 0.2, 0.2, 0.2, 0.34
+  ]
+  columnsWidths [
+    0.4
+  ]
+  layout [
+    "LeftSidedDoor (1, 1, 1, 6, 1.5)"
+    "Shelf (1,2, 1, 0)"
+    "Shelf (1,3, 1, 0)"
+    "Shelf (1,4, 1, 0)"
+    "Shelf (1,5, 1, 0)"
+    "Shelf (1,6, 1, 0)"
+  ]
+  handle CabinetHandle {
+    translation 0 0 -0.3
+    handleLength 0.1
+    handleRadius 0.008
+    handleColor 0.427451 0.513725 0.533333
+  }
+  primaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+  secondaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+}
+Cabinet {
+  translation -0.11 1.65 0.15
+  rotation 0 0 1 -1.5707953071795862
+  name "cabinet(2)"
+  depth 0.67
+  outerThickness 0.02
+  rowsHeights [
+    0.68, 0.25, 0.25, 0.25, 0.25, 0.34
+  ]
+  columnsWidths [
+    0.44
+  ]
+  layout [
+    "RightSidedDoor (1, 2, 1, 3, 1.5)"
+    "RightSidedDoor (1, 5, 1, 2, 1.5)"
+    "Shelf (1,2, 1, 0)"
+    "Shelf (1,3, 1, 0)"
+    "Shelf (1,4, 1, 0)"
+    "Shelf (1,5, 1, 0)"
+    "Shelf (1,6, 1, 0)"
+  ]
+  handle CabinetHandle {
+    translation 0 -0.15 0
+    handleLength 0.1
+    handleRadius 0.008
+    handleColor 0.427451 0.513725 0.533333
+  }
+  primaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+  secondaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+}
+Cabinet {
+  translation 2.15 -0.1 1.4
+  rotation 0 0 1 3.14159
+  name "cabinet(3)"
+  outerThickness 0.02
+  rowsHeights [
+    0.21, 0.21, 0.22
+  ]
+  columnsWidths [
+    0.44, 0.44, 0.44
+  ]
+  layout [
+    "RightSidedDoor (1, 1, 1, 3, 1.5)"
+    "LeftSidedDoor (2, 1, 1, 3, 1.5)"
+    "LeftSidedDoor (3, 1, 1, 3, 1.5)"
+    "Shelf (1, 2, 3, 0)"
+    "Shelf (1, 3, 2, 0)"
+    "Shelf (1, 1, 0, 1)"
+    "Shelf (2, 1, 0, 3)"
+  ]
+  handle CabinetHandle {
+    translation 0 -0.2 0
+    handleLength 0.1
+    handleRadius 0.008
+    handleColor 0.427451 0.513725 0.533333
+  }
+  primaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+  secondaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+}
+Cabinet {
+  translation 0.37 1.647 1.4
+  rotation 0 0 1 -1.5707953071795862
+  name "cabinet(4)"
+  outerThickness 0.02
+  rowsHeights [
+    0.21, 0.21, 0.22
+  ]
+  columnsWidths [
+    0.44
+  ]
+  layout [
+    "RightSidedDoor (1, 1, 1, 3, 1.5)"
+    "Shelf (1, 2 ,1 , 0)"
+    "Shelf (1, 3 ,1 , 0)"
+  ]
+  handle CabinetHandle {
+    translation 0 -0.2 0
+    handleLength 0.1
+    handleRadius 0.008
+    handleColor 0.427451 0.513725 0.533333
+  }
+  primaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+  secondaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+}
+Cabinet {
+  translation 0.79 1.48 0.15
+  rotation 0 0 1 -1.5707953071795862
+  name "cabinet(5)"
+  outerThickness 0.02
+  rowsHeights [
+    0.21, 0.21, 0.22
+  ]
+  columnsWidths [
+    0.34, 0.47, 0.47
+  ]
+  layout [
+    "RightSidedDoor (2, 1, 1, 3, 1.5)"
+    "LeftSidedDoor (3, 1, 1, 3, 1.5)"
+    "RightSidedDoor (1, 1, 1, 3, 1.5)"
+    "Shelf (1, 2, 1, 0)"
+    "Shelf (1, 3, 1, 0)"
+    "Shelf (1, 1, 0, 3)"
+    "Shelf (2, 1, 0, 3)"
+  ]
+  handle CabinetHandle {
+    translation 0 0 0.1
+    handleLength 0.1
+    handleRadius 0.008
+    handleColor 0.427451 0.513725 0.533333
+  }
+  primaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+  secondaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+}
+Cabinet {
+  translation 2.15 -0.12 0.15
+  rotation 0 0 1 3.14159
+  depth 0.7
+  outerThickness 0.02
+  rowsHeights [
+    0.25, 0.25, 0.14
+  ]
+  columnsWidths [
+    0.76, 0.54, 0.43, 0.43
+  ]
+  layout [
+    "LeftSidedDoor (2, 1, 1, 2, 1.5)"
+    "LeftSidedDoor (4, 1, 1, 3, 1.5)"
+    "RightSidedDoor (3, 1, 1, 3, 1.5)"
+    "Drawer (1, 1, 1, 1, 3.5)"
+    "Drawer (1, 2, 1, 1, 3.5)"
+    "Drawer (1, 3, 1, 1, 3.5)"
+    "Drawer (2, 3, 1, 1, 3.5)"
+    "Shelf (1, 2, 1, 0)"
+    "Shelf (1, 3, 2, 0)"
+    "Shelf (3, 2, 2, 0)"
+    "Shelf (1, 1, 0, 3)"
+    "Shelf (2, 1, 0, 3)"
+    "Shelf (3, 1, 0, 1)"
+  ]
+  handle CabinetHandle {
+    handleLength 0.1
+    handleRadius 0.008
+    handleColor 0.427451 0.513725 0.533333
+  }
+  primaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+  secondaryAppearance PaintedWood {
+    colorOverride 0.2 0.2 0.2
+  }
+}
+Floor {
+  translation 0 -0.17 0
+  rotation 0 0 1 1.5708
+  name "floor(1)"
+  size 3.6666 4.5
+  tileSize 1 1
+  appearance Parquetry {
+  }
+}
+Floor {
+  translation -0.5 -3 0
+  rotation 0 0 1 1.5708
+  size 2 3.5
+  tileSize 1 1
+  appearance Parquetry {
+  }
+}
+Ceiling {
+  translation 0 -1.1 2.4
+  size 4.7 5.9
+}
+Wall {
+  translation 1.8 1.75 0
+  rotation 0 0 1 1.5708
+  name "wall(1)"
+  size 0.2 0.7 2.4
+}
+Wall {
+  translation 2.25 -0.15 0
+  rotation 0 0 1 3.1416
+  name "wall(2)"
+  size 0.2 4 2.4
+}
+Wall {
+  translation -0.75 1.75 0
+  rotation 0 0 1 1.5708
+  name "wall(3)"
+  size 0.2 2.8 2.4
+}
+Wall {
+  translation -2.25 1.35 0
+  name "wall(4)"
+}
+Wall {
+  translation -2.25 -0.45 0
+  name "wall(5)"
+}
+Wall {
+  translation -2.25 -2.985 0
+  name "wall(6)"
+  size 0.2 2.07 2.4
+}
+Wall {
+  translation -0.5 -3.92 0
+  name "wall(7)"
+  size 3.3 0.2 2.4
+}
+Wall {
+  translation 1.25 -2.986 0
+  name "wall(8)"
+  size 0.2 2.07 2.4
+}
+Wall {
+  translation 1.75 -2.05 0
+  rotation 0 0 1 4.71239
+  size 0.2 0.8 2.4
+}
+Door {
+  translation -2.25 -1.45 0
+  position -0.000149407452486372
+}
+SolidBox {
+  translation 1.55 -0.12 0.07
+  name "box(1)"
+  size 0.2 2.2 0.16
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 4 4
+    }
+  }
+}
+SolidBox {
+  translation 0.65 1.08 0.07
+  rotation 0 0 1 1.5708
+  name "box(2)"
+  size 0.2 2 0.16
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 4 4
+    }
+  }
+}
+SolidBox {
+  translation 1.9 -1.12 0.07
+  rotation 0 0 -1 4.71239
+  name "box(3)"
+  size 0.2 0.5 0.16
+  appearance PBRAppearance {
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 4 4
+    }
+  }
+}
+SolidBox {
+  translation -0.25 1.415 0.07
+  rotation 0 0 -1 6.28318
+  name "box(4)"
+  size 0.2 0.47 0.16
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 4 4
+    }
+  }
+}
+SolidBox {
+  translation -1.23 1.645 0.03
+  name "box(5)"
+  size 1.84 0.01 0.07
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 1 8
+    }
+  }
+}
+SolidBox {
+  translation -2.145 0.345 0.03
+  rotation 0 0 1 1.5708
+  name "box(6)"
+  size 2.59 0.01 0.07
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 1 8
+    }
+  }
+}
+SolidBox {
+  translation -2.145 -2.885 0.03
+  rotation 0 0 1 1.5708
+  name "box(7)"
+  size 1.87 0.01 0.07
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 1 8
+    }
+  }
+}
+SolidBox {
+  translation 1.645 -1.945 0.03
+  rotation 0 0 -1 3.14159
+  name "box(8)"
+  size 1.01 0.01 0.07
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 1 8
+    }
+  }
+}
+SolidBox {
+  translation 1.145 -2.88 0.03
+  rotation 0 0 1 4.71239
+  name "box(9)"
+  size 1.86 0.01 0.07
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 1 8
+    }
+  }
+}
+SolidBox {
+  translation -0.495 -3.815 0.03
+  rotation 0 0 1 3.14159
+  size 3.29 0.01 0.07
+  appearance PBRAppearance {
+    baseColor 0.8 0.8 0.8
+    roughness 0.5
+    metalness 0
+    textureTransform TextureTransform {
+      scale 1 8
+    }
+  }
+}
+Window {
+  translation -2.25 0.45 0
+  rotation 0 0 1 3.14159
+  name "window(1)"
+  bottomWallHeight 0.9
+  windowHeight 1
+  windowSillSize 0.01 0.05
+}
+Window {
+  translation 1.05 1.75 0
+  rotation 0 0 1 1.5708
+  bottomWallHeight 1.2
+  windowHeight 1
+  windowSillSize 0.01 0.05
+}
+Fridge {
+  translation 1.8 -1.57 0
+  rotation 0 0 -1 3.14159
+}
+Worktop {
+  translation 0.345 1.31 0.86
+  rotation 0 0 1 4.71239
+  name "worktop(1)"
+  size 0.7 0.43 0.06
+}
+Worktop {
+  translation 0.78 1.531 0.86
+  rotation 0 0 1 4.71239
+  name "worktop(2)"
+  size 0.237 0.44 0.06
+}
+Worktop {
+  translation 0.780001 1.003 0.86
+  rotation 0 0 1 4.71239
+  name "worktop(3)"
+  size 0.085 0.442 0.06
+}
+Worktop {
+  translation 1.22 1.306 0.86
+  rotation 0 0 -1 1.5708
+  name "worktop(4)"
+  size 0.69 0.44 0.06
+}
+Worktop {
+  translation 1.79 0.435 0.86
+  size 0.7 2.43 0.06
+}
+Sink {
+  translation 0.78 1.33 0.87
+  rotation 0 0 1 4.71239
+}
+HotPlate {
+  translation 1.62912 1.14971 0.86
+  rotation 0 0 -1 5.49779
+}
+Oven {
+  translation -0.11 1.24 0.17
+  rotation 0 0 1 -1.5707953071795862
+}
+Solid {
+  translation 2.01 1.48 2.09
+  rotation 0 0 1 0.785398
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.8 0.8
+        baseColorMap ImageTexture {
+          url [
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/roughcast.jpg"
+          ]
+        }
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 0.45 0.35 0.61
+      }
+    }
+  ]
+  name "solid(1)"
+}
+Solid {
+  translation 1.8 1.3 1.742
+  rotation 0 0 -1 5.89049
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.8 0.8
+        baseColorMap ImageTexture {
+          url [
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/wood.jpg"
+          ]
+        }
+        roughness 0.5
+        metalness 0
+      }
+      geometry Cylinder {
+        height 0.1
+        radius 0.35
+        subdivision 8
+      }
+    }
+  ]
+  name "solid(2)"
+}
+Solid {
+  translation 1.8 1.3 1.692
+  rotation 0 0 1 0.261799
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.8 0.8
+        baseColorMap ImageTexture {
+          url [
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/samples/environments/indoor/worlds/textures/exhaust_hood.jpg"
+          ]
+        }
+        roughness 0.5
+        metalness 0
+      }
+      geometry Cylinder {
+        height 0.001
+        radius 0.27
+        subdivision 8
+      }
+    }
+  ]
+}
+Table {
+  translation -1.21 1.31 0
+  rotation 0 0 1 3.14159
+  name "table(1)"
+  size 1.7 0.6 0.8
+}
+Table {
+  translation -0.65 -1.43 0
+  rotation 0 0 1 6.28319
+}
+CerealBox {
+  translation -0.43 -0.94 0.74
+  name "cereal box(3)"
+  size 0.07 0.07 0.3
+  textureUrl [
+    "textures/milk_box_greenv2.png"
+  ]
+}
+BeerBottle {
+  translation -0.502551 -0.707258 0.7404203868220014
+  rotation -1.1867168200221263e-16 6.627709695435697e-18 1 1.3090000000000002
+  name "beer bottle(3)"
+}
+BeerBottle {
+  translation -0.43516898152021793 -0.6113597720472751 0.7404432619646764
+  rotation 0.00040965095958500565 0.00044131539264569847 0.9999998187133915 1.3090024660365613
+  name "beer bottle(4)"
+}
+BeerBottle {
+  translation -0.4962595358977197 -0.6054892279810936 0.7404433019646008
+  rotation -0.00041038334268346597 -0.00044209105400755963 0.9999998180704895 1.309002467111206
+  name "beer bottle(5)"
+}
+Orange {
+  translation -0.44 -0.8099999999995696 0.7897645599999997
+  rotation -0.9999999999999999 0 0 8.650923485136405e-12
+  name "orange(8)"
+}
+CeilingLight {
+  translation -0.7 -1.5 2.4
+  pointLightColor 1 0.9764705882352941 0.9058823529411765
+  pointLightIntensity 4
+}
+Chair {
+  translation -0.64 -0.5 0
+  rotation 0 0 1 -1.5707953071795862
+  name "chair(1)"
+}
+Chair {
+  translation -0.64 -2.33 0
+  rotation 0 0 -1 -1.5707953071795862
+  name "chair(2)"
+}
+Chair {
+  translation -0.18 -1.87 0.01
+  rotation 0 0 -1 3.14159
+  name "chair(3)"
+}
+Chair {
+  translation -1.09 -1.05 0
+  name "chair(4)"
+}
+Chair {
+  translation -0.18 -1.05 0
+  rotation 0 0 -1 3.14159
+  name "chair(5)"
+}
+Chair {
+  translation -1.12 -1.87 0
+}
+Carafe {
+  translation -0.6300279142350714 -0.734801933478765 0.7388249026218343
+  rotation 0.0005490160394449774 0.00023076652389534614 0.9999998226640842 -2.345780126694537
+}
+WaterBottle {
+  translation 2.032310019377189 -1.387279997174762 0.583373242037337
+  rotation 0.7148231951093621 -0.11131103038206547 -0.6903894945962936 2.721859905420659
+  name "water bottle(1)"
+}
+WaterBottle {
+  translation -0.48093299999999994 -1.15603 0.7378038001968144
+  rotation -0.003457659250421056 -0.9991185845364091 -0.04183418012188352 3.0149209287471225e-16
+  name "water bottle(2)"
+}
+WaterBottle {
+  translation 2.041540016834048 -1.645060001468299 0.583373242037127
+  rotation 0.3271619369838887 -0.8562248350786044 -0.3998050759852443 1.7637896844662673
+  name "water bottle(3)"
+}
+WaterBottle {
+  translation 2.026139954181445 -1.7319199997113706 0.5833732420322172
+  rotation 0.06938932052465868 -0.9947242942298039 -0.07555594394979603 1.5778410316776958
+  name "water bottle(4)"
+}
+WaterBottle {
+  translation 2.0473100240774804 -1.8254399999563147 0.583373242037689
+  rotation 0.6779868166504486 -0.28733892229431895 -0.6765871859434895 2.5804098426558086
+}
+BeerBottle {
+  translation 2.0412800000000004 -1.6112399999999998 0.29521185829382307
+  rotation 6.246449599225667e-15 -9.675462826528722e-15 -1 0.2617989999999976
+  name "beer bottle(1)"
+}
+Can {
+  translation 1.94171 -1.53737 0.36103132967390966
+  rotation -4.670013412221507e-15 -7.044941625799091e-16 -1 0.08885149999999996
+  name "can(1)"
+}
+Can {
+  translation 1.7218 -1.51734 0.36103133034216434
+  rotation 1.173122093488277e-16 2.4504639645028416e-16 0.9999999999999999 -2.8791699999999993
+}
+BeerBottle {
+  translation 1.8872499999999999 -1.71215 0.295211858199027
+  rotation 1.891179640472454e-15 2.856877647917545e-15 1 0.7853979999999998
+  name "beer bottle(2)"
+}
+BeerBottle {
+  translation 1.8952000000000007 -1.3844600000000005 0.29521185819902707
+  rotation -2.5023254968507614e-15 3.0935677923859614e-15 1 -2.8797900000000007
+}
+FruitBowl {
+  translation 1.7718000000044196 -1.6273400000004932 0.04945063994263431
+  rotation -0.15478305699583303 -0.9877601892621104 0.01928765864237002 0.00012994830466645234
+  name "fruit bowl(1)"
+}
+FruitBowl {
+  translation -0.6855010000004292 -1.7539999999985572 0.7395094995078983
+  rotation -0.015054114285455182 -0.08937427654021064 0.9958843368263175 0.0020858697557238582
+}
+Apple {
+  translation -0.7428251063653235 -1.6976784215852232 0.7991758976341067
+  rotation 0.39260077144674 -0.3262411788097036 0.8599019290060231 3.0330230312788204
+  name "apple(1)"
+}
+Apple {
+  translation -0.7426080785809845 -1.8075599696190559 0.7992299455856215
+  rotation 0.7079129122912583 0.47425162052735875 -0.5233972764912742 1.983206788264272
+  name "apple(2)"
+}
+Apple {
+  translation -0.6426463485145922 -1.810324747245456 0.7992027061474953
+  rotation -0.07308689676045396 0.9139626285036047 -0.3991623970525138 1.938792784892337
+}
+Orange {
+  translation -0.6910000973026372 -1.7524432522201427 0.8647421143744376
+  rotation 0.6142240933268889 0.545241050988929 0.5704743285137812 1.9509254416466708
+  name "orange(1)"
+}
+Orange {
+  translation 1.7143676067658546 -1.5697416503459074 0.10921032771776355
+  rotation 0.5578584011909675 0.07360581913192284 0.8266657048714289 -2.2960079941160747
+  name "orange(2)"
+}
+Orange {
+  translation -0.640068135956197 -1.6966981273303423 0.7992403211850462
+  rotation -0.45160403558154155 0.8371498675694341 0.3085998935109092 -2.320564578671554
+  name "orange(3)"
+}
+Orange {
+  translation 1.7179586635189459 -1.6848675138560534 0.10919024735364338
+  rotation -0.10916483283835218 0.9418588948437157 -0.3177811534297611 3.054176596273476
+  name "orange(4)"
+}
+Orange {
+  translation 1.8440791792927178 -1.69976634733303 0.1549663066719217
+  rotation -0.12280586676990388 0.2557540785178742 0.9589100950602021 1.9051985839159553
+  name "orange(5)"
+}
+Orange {
+  translation 1.6894496010868858 -1.6281675009455416 0.18625219796852147
+  rotation 0.6696168854826713 -0.27901301125898414 0.6883058667661354 -2.627079911006239
+  name "orange(6)"
+}
+Orange {
+  translation 1.8455887097543622 -1.553462251267144 0.15965244506561416
+  rotation -0.6980889255638609 -0.6932136516470555 0.17923918426295352 1.0030705523225516
+  name "orange(7)"
+}
+Orange {
+  translation 1.7975710555736442 -1.6246210810086477 0.10900576534327576
+  rotation -0.18687985635900703 0.8244402928105394 0.5342041958630696 0.6455132195119777
+}
+Cookware {
+  translation 1.6673572096630431 1.3201620164720262 0.890035102232741
+  rotation 0.0006362684070086806 -0.0004968784946991146 0.9999996741370848 2.3581195161206794
+}
+Lid {
+  translation 1.6666607952266292 1.3196221239390418 0.9605287786169029
+  rotation 0.8702816144913631 0.4925542690565508 -0.0004511235677509714 0.0014923210214541464
+}
+WoodenSpoon {
+  translation 1.248559978589088 1.3760500499763062 0.8892104107940774
+  rotation 0.0003004061911820341 -0.0025943558307514655 0.9999965895311561 0.2307929234175004
+}
+Fork {
+  translation -0.9701729345368187 -0.9009309088621572 0.7411398509830236
+  rotation -0.003296325350853985 -0.2886489105702128 -0.957429339776994 0.023879089197167743
+}
+Spoon {
+  translation -0.9696029908050869 -1.2214 0.7424989160071873
+  rotation -7.59320363542692e-15 -1 -2.728262900063392e-15 0.033861182437689145
+  name "spoon(1)"
+}
+Spoon {
+  translation -0.8455824255881458 -1.0212934003860463 0.7424986268872449
+  rotation 0.017327364453234344 -0.017264484840519147 0.9997008052433969 1.5289429020626406
+  type "tea"
+}
+Knife {
+  translation -0.9899830610282906 -1.1512099391883053 0.7391082103114796
+  rotation 0.9999871868471139 1.7534330342039396e-07 -0.005062226937323968 -3.1415545932004156
+}
+Plate {
+  translation -0.9700129321447145 -1.0300002177539005 0.739954296585604
+  rotation -9.291609936208444e-05 -2.1685620387624106e-05 0.9999999954481663 -3.1415900111156416
+}
+Glass {
+  translation -0.800252 -1 0.7389666463502064
+  rotation 0.7591238325433546 0.6506775707514469 0.018700422072364213 7.836637565658062e-16
+}
+Wineglass {
+  translation -0.787671 -1.0978 0.7395607602373828
+  rotation -0.10175234172153239 -0.4918029819330207 -0.8647405899551457 2.9497301808284494e-16
+}
+HoneyJar {
+  translation 1.71438 0.70423 0.889401900098721
+  rotation -0.9355100960838793 -0.3274285336293579 0.13270800838856447 5.666917734025617e-16
+}
+JamJar {
+  translation 1.6346183051194245 -0.43864003039113936 0.8894583599184802
+  rotation 0.00014852303026595927 0.0005828393661143918 0.999999819119575 2.6393408037828614
+  name "jam jar(1)"
+  textureLidUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/textures/red_jar_lid.jpg"
+  ]
+}
+JamJar {
+  translation -0.37955699999999987 -0.671203 0.7394019014994001
+  rotation -7.508137590603355e-16 -1.3529936606209401e-16 0.9999999999999999 2.62768
+  name "jam jar(2)"
+  textureLidUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/textures/red_jar_lid.jpg"
+  ]
+}
+JamJar {
+  translation 1.92638 0.493697 0.889401900098721
+  rotation 1.1928278272395476e-16 2.957356454166154e-17 1 3.14159
+}
+CerealBox {
+  translation 2.02479 0.333777 0.8896076003911216
+  rotation 2.7140176995298978e-18 1.0667081668211793e-18 1 -2.6189053071795856
+  name "cereal box(1)"
+}
+CerealBox {
+  translation 2.05319 0.0376474 0.8896076003911216
+  rotation 1.2779852324161273e-17 -1.2628247308645457e-17 1 2.87916
+  name "cereal box(2)"
+  textureUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/textures/cereal_box_1.jpg"
+  ]
+}
+CerealBox {
+  translation 1.85996 -0.607243 0.8896076003911216
+  rotation -2.367422910505996e-17 -5.586324546527685e-18 1 2.87972
+  textureUrl [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/breakfast/protos/textures/cracotte_box.jpg"
+  ]
+}
+BiscuitBox {
+  translation -0.3019484541366475 -0.7680739629335663 0.7398430399999998
+  rotation -7.131044272320959e-17 4.390583968538319e-16 -1 0.26288490285462435
+}
+Tiago {
+  translation -0.001826795327107793 -0.00013548726516002252 0.09312801333953394
+  rotation -0.006888914457318239 0.004075020130938363 0.9999679680212423 -2.3562159742754267
+  name "Tiago"
+  controller "<extern>"
+}

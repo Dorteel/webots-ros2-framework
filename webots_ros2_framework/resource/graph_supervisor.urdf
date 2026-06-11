@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="Graph supervisor">
+  <webots>
+    <plugin type="webots_ros2_framework.oracle.Oracle"/>
+  </webots>
+</robot>
